@@ -1,0 +1,5 @@
+server:
+  port: "3099"
+prometheus:
+  url: "http://localhost:9090"
+  timeout: 10
