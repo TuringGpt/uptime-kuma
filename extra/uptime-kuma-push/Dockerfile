@@ -1,4 +1,4 @@
-FROM node AS build
+FROM us-docker.pkg.dev/turing-230020/turing-hardened-images/node:20-dev AS build
 RUN useradd --create-home kuma
 USER kuma
 WORKDIR /home/kuma
