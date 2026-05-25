@@ -1,4 +1,4 @@
-FROM us-docker.pkg.dev/turing-230020/turing-hardened-images/node:20-dev AS build
+FROM us-docker.pkg.dev/turing-230020/turing-hardened-images/node:26-h-202603 AS build
 RUN useradd --create-home kuma
 USER kuma
 WORKDIR /home/kuma
@@ -14,5 +14,4 @@ WORKDIR /home/kuma
 COPY --from=build /home/kuma/uptime-kuma-push ./uptime-kuma-push
 
 ENTRYPOINT ["/home/kuma/uptime-kuma-push"]
-
 
